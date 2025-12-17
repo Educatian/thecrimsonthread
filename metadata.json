@@ -1,0 +1,5 @@
+{
+  "name": "The Crimson Thread",
+  "description": "An AI-powered academic advisor that creates detailed, structured timelines for PhD programs based on your target graduation date. Generate a plan and export key milestones to your calendar.",
+  "requestFramePermissions": []
+}
